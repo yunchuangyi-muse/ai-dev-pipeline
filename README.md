@@ -3,7 +3,7 @@
 A practical, model-agnostic workflow for a small team (or a solo founder) that
 uses AI agents to ship real software without giving up control. It has been
 used daily since November 2026 to maintain production systems for a
-9-person software company in western China (smart-livestock platforms).
+9-person software company.
 
 The idea: split the work across four specialised bots, use a *different*
 model family for testing than for coding (no athlete-as-referee), and put a
